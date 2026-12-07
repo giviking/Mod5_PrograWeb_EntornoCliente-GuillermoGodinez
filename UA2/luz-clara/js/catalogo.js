@@ -42,5 +42,6 @@ fetch("data/servicios.json")
     catalogo = datos.servicios; //el vector dentro del objeto
     console.log(`Servicios recibidos: ${catalogo.length}`);
     //llamada a la funcion
+    mostrarCatalogo();
 }
 //me hace falta como por la linea 30
