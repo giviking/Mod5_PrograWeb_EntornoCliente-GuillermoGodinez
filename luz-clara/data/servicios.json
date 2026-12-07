@@ -21,7 +21,7 @@
     {
       "id": 3,
       "nombre": "Producto para tienda en linea",
-      "categoria": "retrato",
+      "categoria": "producto",
       "precio": 30000,
       "disponible": true
     },
