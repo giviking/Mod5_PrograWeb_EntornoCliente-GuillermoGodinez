@@ -1,0 +1,21 @@
+{
+  "negocio": "Librería Página Abierta",
+  "libros": [
+    { "codigo": "LI-01", "nombre": "Novela de misterio", "categoria": "novela",
+      "precio": 12500, "disponible": true, "destacado": false },
+    { "codigo": "LI-02", "nombre": "Novela histórica", "categoria": "novela",
+      "precio": 14800, "disponible": true, "destacado": true },
+    { "codigo": "LI-03", "nombre": "Cuentos ticos", "categoria": "novela",
+      "precio": 9900, "disponible": false, "destacado": false },
+    { "codigo": "LI-04", "nombre": "Astronomía básica", "categoria": "ciencia",
+      "precio": 17500, "disponible": true, "destacado": false },
+    { "codigo": "LI-05", "nombre": "Programación para todos", "categoria": "ciencia",
+      "precio": 21000, "disponible": true, "destacado": false },
+    { "codigo": "LI-06", "nombre": "El mundo de los insectos", "categoria": "ciencia",
+      "precio": 15000, "disponible": false, "destacado": false },
+    { "codigo": "LI-07", "nombre": "Libro para colorear", "categoria": "infantil",
+      "precio": 5500, "disponible": true, "destacado": false },
+    { "codigo": "LI-08", "nombre": "Cuentos para dormir", "categoria": "infantil",
+      "precio": 8500, "disponible": true, "destacado": false }
+  ]
+}
