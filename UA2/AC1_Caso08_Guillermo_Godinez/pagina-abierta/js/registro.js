@@ -47,9 +47,9 @@ class Registro {
     // Fecha: new Date(this.fecha).toLocaleDateString("es-CR")
     //Devuelve el pedido formateado
     const totalFormateado = this.total().toLocaleString("es-CR");
-    const fechaFormateada = new Data(this.fecha).toLocaleDateString("es-CR");
+    const fechaFormateada = new Date(this.fecha).toLocaleDateString("es-CR");
 
-    return `${this.cliente} . ${this.cantidad} x ${this.item.nombre} . ¢${totalFormateado} . ${fechaFormateada}`;
+    return `${this.cliente} · ${this.cantidad} × ${this.item.nombre} · ₡${totalFormateado} · ${fechaFormateada}`;
   }
 }
 
