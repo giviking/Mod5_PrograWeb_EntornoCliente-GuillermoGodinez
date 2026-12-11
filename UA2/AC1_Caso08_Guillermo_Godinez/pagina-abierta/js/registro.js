@@ -53,4 +53,3 @@ class Registro {
   }
 }
 
-//inicio con la revision de las correcciones
