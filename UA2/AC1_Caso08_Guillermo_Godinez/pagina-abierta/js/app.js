@@ -16,6 +16,9 @@ const estimado = document.getElementById("estimado");
 const enviar = document.getElementById("enviar");
 const listaRegistros = document.getElementById("lista-registros");
 const textoUbicacion = document.getElementById("texto-ubicacion");
+//se agregar ubicar
+const botonUbicar = document.getElementById("ubicar"); 
+
 
 // ---------- Datos
 const CLAVE_REGISTROS = "pagina-abierta.registros";
@@ -236,7 +239,7 @@ function registrarPedido(evento) {
 }
 
 // ---------- 4. Geolocalización
-function mostrarUbicacion(u) {
+function mostrarUbicacion(ubicacion) {
   // "Ubicación guardada: lat, lng · fecha"
 
   // Registra un pedido y actualiza el historial guardado y visible
