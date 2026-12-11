@@ -52,3 +52,5 @@ class Registro {
     return `${this.cliente} . ${this.cantidad} x ${this.item.nombre} . ¢${totalFormateado} . ${fechaFormateada}`;
   }
 }
+
+//inicio con la revision de las correcciones
